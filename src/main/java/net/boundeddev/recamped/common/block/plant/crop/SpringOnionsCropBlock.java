@@ -14,7 +14,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class SpringOnionsCropBlock extends CropBlock {
     public static final int MAX_AGE = 3;
-    public static final IntegerProperty AGE = IntegerProperty.create("age", 0, 3);
+    public static final IntegerProperty AGE = IntegerProperty.create("stage", 0, 3);
     private static final VoxelShape[] SHAPE_BY_AGE =
             new VoxelShape[]{
                     Block.box(0.0, 0.0, 0.0, 16.0, 2.0, 16.0),

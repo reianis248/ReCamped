@@ -17,11 +17,15 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.TreeConfiguration;
 import net.minecraft.world.level.levelgen.feature.featuresize.TwoLayersFeatureSize;
+import net.minecraft.world.level.levelgen.feature.foliageplacers.BlobFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.MegaPineFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.foliageplacers.PineFoliagePlacer;
+import net.minecraft.world.level.levelgen.feature.foliageplacers.SpruceFoliagePlacer;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 import net.minecraft.world.level.levelgen.feature.stateproviders.WeightedStateProvider;
+import net.minecraft.world.level.levelgen.feature.trunkplacers.FancyTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.ForkingTrunkPlacer;
+import net.minecraft.world.level.levelgen.feature.trunkplacers.GiantTrunkPlacer;
 import net.minecraft.world.level.levelgen.feature.trunkplacers.StraightTrunkPlacer;
 
 import java.util.List;
@@ -33,12 +37,12 @@ public class RCPConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> AUTUMN_OAK_KEY = registerKey("autumn_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GOLDEN_BIRCH_KEY = registerKey("golden_birch");
 //    public static final ResourceKey<ConfiguredFeature<?, ?>> DARK_GOLDEN_BIRCH_KEY = registerKey("dark_golden_birch");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_RED_OAK_KEY = registerKey("huge_red_oak");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_YELLOW_OAK_KEY = registerKey("huge_yellow_oak");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_ORANGE_OAK_KEY = registerKey("huge_orange_oak");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> NEW_HUGE_OAK_KEY = registerKey("new_huge_oak");
+//    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_RED_OAK_KEY = registerKey("huge_red_oak");
+//    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_ORANGE_OAK_KEY = registerKey("huge_orange_oak");
+//    public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_YELLOW_OAK_KEY = registerKey("huge_yellow_oak");
+public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_OAK_KEY = registerKey("huge_oak");
     public static final ResourceKey<ConfiguredFeature<?, ?>> LAVENDER_PINE_KEY = registerKey("lavender_pine");
-    
+
     public static final ResourceKey<ConfiguredFeature<?, ?>> CUSTOM_TREE_KEY =
             ResourceKey.create(Registries.CONFIGURED_FEATURE,
                     ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "custom_tree"));
@@ -59,12 +63,26 @@ public class RCPConfiguredFeatures {
                 ))
         ));
 
+        context.register(HUGE_OAK_KEY, new ConfiguredFeature<>(
+                ReCampedFeatures.NBT_TREE.get(),
+                new NbtTreeConfig(List.of(
+                        ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "huge_oak/huge_oak"),
+                        ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "huge_oak/huge_red_oak"),
+                        ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "huge_oak/huge_orange_oak"),
+                        ResourceLocation.fromNamespaceAndPath(ReCamped.MOD_ID, "huge_oak/huge_yellow_oak")
+                ))
+        ));
+
         register(context, ASPEN_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(ReCampedNaturalBlocks.ASPEN_LOG.get()),
                 new StraightTrunkPlacer(8, 3, 2),
 
                 BlockStateProvider.simple(ReCampedNaturalBlocks.ASPEN_LEAVES.get()),
-                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+                new PineFoliagePlacer(
+                        ConstantInt.of(2),
+                        ConstantInt.of(0),
+                        ConstantInt.of(3)
+                ),
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
         );
@@ -73,7 +91,11 @@ public class RCPConfiguredFeatures {
                 new StraightTrunkPlacer(4, 2, 0),
 
                 BlockStateProvider.simple(ReCampedNaturalBlocks.RED_OAK_LEAVES.get()),
-                new PineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+                new BlobFoliagePlacer(
+                        ConstantInt.of(2),
+                        ConstantInt.of(0),
+                        3
+                ),
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
         );
@@ -82,10 +104,28 @@ public class RCPConfiguredFeatures {
                 new ForkingTrunkPlacer(12, 2, 0),
 
                 new WeightedStateProvider(autumnOakLeavesList.build()),
-                new MegaPineFoliagePlacer(ConstantInt.of(2), ConstantInt.of(0), ConstantInt.of(3)),
+                new MegaPineFoliagePlacer(
+                        ConstantInt.of(2),
+                        ConstantInt.of(0),
+                        ConstantInt.of(3)
+                ),
 
                 new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
         );
+        register(context, LAVENDER_PINE_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
+                BlockStateProvider.simple(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get()),
+                new StraightTrunkPlacer(12, 2, 0),
+
+                BlockStateProvider.simple(ReCampedNaturalBlocks.LAVENDER_PINE_LEAVES.get()),
+                new SpruceFoliagePlacer(
+                        ConstantInt.of(2), // Max radius: keeps the base slim (5x5 max width) instead of fat
+                         ConstantInt.of(1), // Offset: adds a sharp 1-block leaf tip on top
+                         ConstantInt.of(4)  // Bare trunk: leaves stretch all the way down to 4 blocks above ground
+                ),
+
+                new TwoLayersFeatureSize(1, 0, 1)).ignoreVines().build()
+        );
+
 
 //      Old Golden Birch
 /**

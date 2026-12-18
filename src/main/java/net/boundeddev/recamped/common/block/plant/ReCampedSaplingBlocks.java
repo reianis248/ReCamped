@@ -26,6 +26,10 @@ public class ReCampedSaplingBlocks {
             () -> new SaplingBlock(ReCampedTreeGrowers.AUTUMN_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
     public static final DeferredBlock<Block> GOLDEN_BIRCH_SAPLING = registerSaplingBlock("golden_birch_sapling",
             () -> new SaplingBlock(ReCampedTreeGrowers.GOLDEN_BIRCH, BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_SAPLING)));
+    public static final DeferredBlock<Block> HUGE_OAK_SAPLING = registerSaplingBlock("huge_oak_sapling",
+            () -> new SaplingBlock(ReCampedTreeGrowers.HUGE_OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+    public static final DeferredBlock<Block> LAVENDER_PINE_SAPLING = registerSaplingBlock("lavender_pine_sapling",
+            () -> new SaplingBlock(ReCampedTreeGrowers.LAVENDER_PINE, BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_WOOD)));
 
 /**
     public static final DeferredBlock<Block> GOLDEN_BIRCH_SAPLING = registerBlock("golden_birch_sapling",

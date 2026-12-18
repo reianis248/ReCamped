@@ -3,6 +3,10 @@
     "recamped:aspen_log",
     "recamped:aspen_wood",
     "recamped:stripped_aspen_log",
-    "recamped:stripped_aspen_wood"
+    "recamped:stripped_aspen_wood",
+    "recamped:lavender_pine_log",
+    "recamped:lavender_pine_wood",
+    "recamped:stripped_lavender_pine_log",
+    "recamped:stripped_lavender_pine_wood"
   ]
 }

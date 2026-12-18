@@ -22,9 +22,10 @@ public class ReCampedPlantBlocks {
     public static final DeferredRegister.Blocks PLANTBLOCK = DeferredRegister.createBlocks(ReCamped.MOD_ID);
 
 
-    public static final DeferredBlock<Block> SPRING_ONIONS = PLANTBLOCK.registerBlock(
+    public static final DeferredBlock<SpringOnionsCropBlock> SPRING_ONIONS = registerPlantBlock(
             "spring_onions",
-            (properties) -> new SpringOnionsCropBlock(properties.mapColor(MapColor.PLANT)
+            () -> new SpringOnionsCropBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.PLANT)
                     .randomTicks()
                     .instabreak()
                     .sound(SoundType.CROP)

@@ -1,6 +1,7 @@
 package net.boundeddev.recamped.common;
 
 import net.boundeddev.recamped.ReCamped;
+import net.boundeddev.recamped.common.block.ReCampedBlocks;
 import net.boundeddev.recamped.common.block.ReCampedNaturalBlocks;
 import net.boundeddev.recamped.common.block.plant.ReCampedSaplingBlocks;
 import net.boundeddev.recamped.common.item.ReCampedFood;
@@ -32,11 +33,35 @@ public class ReCampedCreativeModeTabs {
 //                        output.accept(CampedBlocks.ASPEN_FENCE.get());
 //                        output.accept(CampedBlocks.ASPEN_DOOR.get());
 //                        output.accept(CampedBlocks.ASPEN_TRAPDOOR.get());
+
+                        output.accept(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get());
+                        output.accept(ReCampedNaturalBlocks.LAVENDER_PINE_WOOD.get());
+                        output.accept(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get());
+                        output.accept(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_WOOD.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_PLANKS.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_STAIRS.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_SLAB.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_FENCE.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_FENCE_GATE.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_PRESSURE_PLATE.get());
+                        output.accept(ReCampedBlocks.LAVENDER_PINE_BUTTON.get());
+                        output.accept(ReCampedNaturalBlocks.LAVENDER_PINE_LEAVES.get());
+                        output.accept(ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING.get());
+
+
                         output.accept(ReCampedNaturalBlocks.RED_OAK_LEAVES.get());
+                        output.accept(ReCampedSaplingBlocks.RED_OAK_SAPLING.get());
+
                         output.accept(ReCampedNaturalBlocks.ORANGE_OAK_LEAVES.get());
                         output.accept(ReCampedNaturalBlocks.YELLOW_OAK_LEAVES.get());
+                        output.accept(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
+                        output.accept(ReCampedSaplingBlocks.HUGE_OAK_SAPLING.get());
+
                         output.accept(ReCampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get());
                         output.accept(ReCampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get());
+                        output.accept(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
+
+
 
                         /* Items */
 //                        output.accept(CampedBurnableItem.LANTERN_OIL.get());
@@ -46,9 +71,6 @@ public class ReCampedCreativeModeTabs {
 //                        output.accept(CampedItems.TWIG.get());
 //                        output.accept(CampedItems.ROPE.get());
 //                        output.accept(CampedItems.WOODEN_BEER_MUG.get());
-                        output.accept(ReCampedSaplingBlocks.RED_OAK_SAPLING.get());
-                        output.accept(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
-                        output.accept(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
                         output.accept(ReCampedFood.BEAR.get());
                         output.accept(ReCampedFood.COOKED_BEAR.get());
                         output.accept(ReCampedFood.FOX.get());

@@ -37,6 +37,7 @@ public class ReCampedClient {
             ItemBlockRenderTypes.setRenderLayer(ReCampedBlocks.ASPEN_DOOR.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ReCampedBlocks.ASPEN_TRAPDOOR.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ReCampedNaturalBlocks.ASPEN_LEAVES.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(ReCampedNaturalBlocks.LAVENDER_PINE_LEAVES.get(), RenderType.cutout());
 
             ItemBlockRenderTypes.setRenderLayer(ReCampedPlantBlocks.SPRING_ONIONS.get(), RenderType.cutout());
         });

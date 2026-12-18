@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "recamped:block/lavender_pine_planks"
+  }
+}

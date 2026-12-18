@@ -31,6 +31,16 @@ public class ReCampedNaturalBlocks {
     public static final DeferredBlock<Block> STRIPPED_ASPEN_WOOD = registerNaturalBlock("stripped_aspen_wood",
             () -> new RCPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_BIRCH_WOOD)));
 
+    public static final DeferredBlock<Block> LAVENDER_PINE_LOG = registerNaturalBlock("lavender_pine_log",
+            () -> new RCPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_WOOD)));
+    public static final DeferredBlock<Block> STRIPPED_LAVENDER_PINE_LOG = registerNaturalBlock("stripped_lavender_pine_log",
+            () -> new RCPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_SPRUCE_LOG)));
+    public static final DeferredBlock<Block> LAVENDER_PINE_WOOD = registerNaturalBlock("lavender_pine_wood",
+            () -> new RCPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_WOOD)));
+    public static final DeferredBlock<Block> STRIPPED_LAVENDER_PINE_WOOD = registerNaturalBlock("stripped_lavender_pine_wood",
+            () -> new RCPFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_SPRUCE_WOOD)));
+
+
     public static final DeferredBlock<LeavesBlock> ASPEN_LEAVES = registerNaturalBlock("aspen_leaves",
             () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LEAVES)) {
                 @Override
@@ -118,6 +128,23 @@ public class ReCampedNaturalBlocks {
             });
     public static final DeferredBlock<LeavesBlock> DARK_GOLDEN_BIRCH_LEAVES = registerNaturalBlock("dark_golden_birch_leaves",
             () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return true;
+                }
+
+                @Override
+                public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 60;
+                }
+
+                @Override
+                public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return 30;
+                }
+            });
+    public static final DeferredBlock<LeavesBlock> LAVENDER_PINE_LEAVES = registerNaturalBlock("lavender_pine_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_LEAVES)) {
                 @Override
                 public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
                     return true;

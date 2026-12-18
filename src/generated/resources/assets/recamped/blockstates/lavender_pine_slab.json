@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "recamped:block/lavender_pine_slab"
+    },
+    "type=double": {
+      "model": "recamped:block/lavender_pine_planks"
+    },
+    "type=top": {
+      "model": "recamped:block/lavender_pine_slab_top"
+    }
+  }
+}

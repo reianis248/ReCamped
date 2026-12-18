@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "recamped:block/lavender_pine_pressure_plate"
+    },
+    "powered=true": {
+      "model": "recamped:block/lavender_pine_pressure_plate_down"
+    }
+  }
+}

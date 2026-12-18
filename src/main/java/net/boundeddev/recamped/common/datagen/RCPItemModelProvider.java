@@ -22,10 +22,16 @@ public class RCPItemModelProvider extends ItemModelProvider {
         buttonItem(ReCampedBlocks.ASPEN_BUTTON, ReCampedBlocks.ASPEN_PLANKS);
         fenceItem(ReCampedBlocks.ASPEN_FENCE, ReCampedBlocks.ASPEN_PLANKS);
 
+        buttonItem(ReCampedBlocks.LAVENDER_PINE_BUTTON, ReCampedBlocks.LAVENDER_PINE_PLANKS);
+        fenceItem(ReCampedBlocks.LAVENDER_PINE_FENCE, ReCampedBlocks.LAVENDER_PINE_PLANKS);
+
+
         saplingItem(ReCampedSaplingBlocks.ASPEN_SAPLING);
         saplingItem(ReCampedSaplingBlocks.RED_OAK_SAPLING);
         saplingItem(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING);
         saplingItem(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING);
+        saplingItem(ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING);
+
 
         basicItem(ReCampedFood.BEAR.get());
         basicItem(ReCampedFood.FOX.get());

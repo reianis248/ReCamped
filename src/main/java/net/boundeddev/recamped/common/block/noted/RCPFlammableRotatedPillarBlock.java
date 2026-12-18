@@ -42,6 +42,15 @@ public class RCPFlammableRotatedPillarBlock extends  RotatedPillarBlock {
             if(state.is(ReCampedNaturalBlocks.ASPEN_WOOD)){
                 return ReCampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
             }
+
+
+            if(state.is(ReCampedNaturalBlocks.LAVENDER_PINE_LOG)){
+                return ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            }
+
+            if(state.is(ReCampedNaturalBlocks.LAVENDER_PINE_WOOD)){
+                return ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            }
         }
 
         return super.getToolModifiedState(state, context, itemAbility, simulate);

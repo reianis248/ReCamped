@@ -69,25 +69,38 @@ public class RCPBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ReCampedNaturalBlocks.STRIPPED_ASPEN_LOG.get());
         dropSelf(ReCampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get());
 
+        dropSelf(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get());
+        dropSelf(ReCampedNaturalBlocks.LAVENDER_PINE_WOOD.get());
+        dropSelf(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get());
+        dropSelf(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_WOOD.get());
+
+
         dropSelf(ReCampedSaplingBlocks.ASPEN_SAPLING.get());
         dropSelf(ReCampedSaplingBlocks.RED_OAK_SAPLING.get());
         dropSelf(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING.get());
         dropSelf(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get());
+        dropSelf(ReCampedSaplingBlocks.HUGE_OAK_SAPLING.get());
+        dropSelf(ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING.get());
+
 
         dropSelf((ReCampedBlocks.ASPEN_PLANKS.get()));
-        dropSelf((ReCampedBlocks.ASPEN_SLAB.get()));
         dropSelf((ReCampedBlocks.ASPEN_STAIRS.get()));
+        dropSelf((ReCampedBlocks.ASPEN_SLAB.get()));
         dropSelf((ReCampedBlocks.ASPEN_FENCE.get()));
         dropSelf((ReCampedBlocks.ASPEN_FENCE_GATE.get()));
-        dropSelf((ReCampedBlocks.ASPEN_BUTTON.get()));
         dropSelf((ReCampedBlocks.ASPEN_PRESSURE_PLATE.get()));
+        dropSelf((ReCampedBlocks.ASPEN_BUTTON.get()));
         dropSelf((ReCampedBlocks.ASPEN_DOOR.get()));
         dropSelf((ReCampedBlocks.ASPEN_TRAPDOOR.get()));
 
-        add(ReCampedNaturalBlocks.ASPEN_LEAVES.get(), block ->
-                createLeavesDrops(block, ReCampedSaplingBlocks.ASPEN_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
-        add(ReCampedNaturalBlocks.RED_OAK_LEAVES.get(), block ->
-                createOakLeavesDrops(block, ReCampedSaplingBlocks.RED_OAK_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_PLANKS.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_STAIRS.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_SLAB.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_FENCE.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_FENCE_GATE.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_PRESSURE_PLATE.get()));
+        dropSelf((ReCampedBlocks.LAVENDER_PINE_BUTTON.get()));
+
 
         add(ReCampedNaturalBlocks.ORANGE_OAK_LEAVES.get(), block ->
                 createOakLeavesDrops(block, ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
@@ -98,6 +111,13 @@ public class RCPBlockLootTableProvider extends BlockLootSubProvider {
                 createLeavesDrops(block, ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
         add(ReCampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get(), block ->
                 createLeavesDrops(block, ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+
+        add(ReCampedNaturalBlocks.ASPEN_LEAVES.get(), block ->
+                createLeavesDrops(block, ReCampedSaplingBlocks.ASPEN_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        add(ReCampedNaturalBlocks.RED_OAK_LEAVES.get(), block ->
+                createOakLeavesDrops(block, ReCampedSaplingBlocks.RED_OAK_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        add(ReCampedNaturalBlocks.LAVENDER_PINE_LEAVES.get(), block ->
+                createOakLeavesDrops(block, ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
     }
 
     @Override

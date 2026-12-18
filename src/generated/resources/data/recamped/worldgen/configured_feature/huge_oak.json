@@ -1,0 +1,11 @@
+{
+  "type": "recamped:nbt_tree",
+  "config": {
+    "structures": [
+      "recamped:huge_oak/huge_oak",
+      "recamped:huge_oak/huge_red_oak",
+      "recamped:huge_oak/huge_orange_oak",
+      "recamped:huge_oak/huge_yellow_oak"
+    ]
+  }
+}

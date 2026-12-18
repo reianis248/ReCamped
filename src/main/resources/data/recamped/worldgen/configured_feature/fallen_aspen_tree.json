@@ -1,0 +1,50 @@
+{
+  "type": "recamped:fallen_tree",
+  "config": {
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "recamped:aspen_log"
+      }
+    },
+    "log_length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 7
+    },
+    "log_decorators": [
+      {
+        "type": "minecraft:attached_to_leaves",
+        "probability": 0.5,
+        "required_empty_blocks": 1,
+        "exclusion_radius_y": 0,
+        "exclusion_radius_xz": 0,
+        "directions": [
+          "up"
+        ],
+        "block_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_carpet"
+          }
+        }
+      },
+      {
+        "type": "minecraft:attached_to_leaves",
+        "probability": 0.5,
+        "required_empty_blocks": 1,
+        "exclusion_radius_y": 0,
+        "exclusion_radius_xz": 0,
+        "directions": [
+          "up"
+        ],
+        "block_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:red_mushroom"
+          }
+        }
+      }
+    ]
+  }
+}

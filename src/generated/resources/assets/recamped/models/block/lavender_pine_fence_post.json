@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "recamped:block/lavender_pine_planks"
+  }
+}

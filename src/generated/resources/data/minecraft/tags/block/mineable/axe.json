@@ -6,13 +6,24 @@
     "recamped:stripped_aspen_log",
     "recamped:stripped_aspen_wood",
     "recamped:aspen_planks",
-    "recamped:aspen_slab",
     "recamped:aspen_stairs",
+    "recamped:aspen_slab",
     "recamped:aspen_fence",
     "recamped:aspen_fence_gate",
-    "recamped:aspen_button",
     "recamped:aspen_pressure_plate",
+    "recamped:aspen_button",
     "recamped:aspen_door",
-    "recamped:aspen_trapdoor"
+    "recamped:aspen_trapdoor",
+    "recamped:lavender_pine_log",
+    "recamped:lavender_pine_wood",
+    "recamped:stripped_lavender_pine_log",
+    "recamped:stripped_lavender_pine_wood",
+    "recamped:lavender_pine_planks",
+    "recamped:lavender_pine_stairs",
+    "recamped:lavender_pine_slab",
+    "recamped:lavender_pine_fence",
+    "recamped:lavender_pine_fence_gate",
+    "recamped:lavender_pine_pressure_plate",
+    "recamped:lavender_pine_button"
   ]
 }
