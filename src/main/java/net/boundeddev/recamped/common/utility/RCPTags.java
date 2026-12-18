@@ -1,4 +1,4 @@
-package net.boundeddev.recamped.common.block.util;
+package net.boundeddev.recamped.common.utility;
 
 import net.boundeddev.recamped.ReCamped;
 import net.minecraft.resources.ResourceLocation;
@@ -14,6 +14,8 @@ public class RCPTags {
         public static final TagKey<Block> BAIT_CRATE = createTag("bait_crate");
 
         public static final TagKey<Block> AUTUMN_LEAVES = createTag("autumn_leaves");
+
+        public static final TagKey<Block> LAVENDER_PINE_WOOD = createTag("lavender_pine_wood");
 
 
         private static TagKey<Block> createTag(String name) {
@@ -32,6 +34,7 @@ public class RCPTags {
 
         public static final TagKey<Item> FRUIT = createTag("fruit");
 
+        public static final TagKey<Item> LAVENDER_PINE_WOOD = createTag("lavender_pine_wood");
 
 
         private static TagKey<Item> createTag(String name) {

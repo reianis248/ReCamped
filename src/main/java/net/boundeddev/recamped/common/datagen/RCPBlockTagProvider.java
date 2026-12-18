@@ -5,7 +5,7 @@ import net.boundeddev.recamped.common.block.ReCampedBlocks;
 import net.boundeddev.recamped.common.block.ReCampedNaturalBlocks;
 import net.boundeddev.recamped.common.block.ReCampedBaitCrate;
 import net.boundeddev.recamped.common.block.plant.ReCampedSaplingBlocks;
-import net.boundeddev.recamped.common.block.util.RCPTags;
+import net.boundeddev.recamped.common.utility.RCPTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -60,6 +60,18 @@ public class RCPBlockTagProvider extends BlockTagsProvider {
 
                 .add(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get())
                 .add(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get());
+
+        tag(BlockTags.PLANKS)
+                .add(ReCampedBlocks.LAVENDER_PINE_PLANKS.get());
+
+        tag(BlockTags.SLABS)
+                .add(ReCampedBlocks.LAVENDER_PINE_SLAB.get());
+
+        tag(RCPTags.Blocks.LAVENDER_PINE_WOOD)
+                .add(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get())
+                .add(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get())
+                .add(ReCampedNaturalBlocks.LAVENDER_PINE_WOOD.get())
+                .add(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_WOOD.get());
 
 
         tag(BlockTags.MINEABLE_WITH_AXE)

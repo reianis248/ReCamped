@@ -3,7 +3,7 @@ package net.boundeddev.recamped.common.datagen;
 import net.boundeddev.recamped.ReCamped;
 import net.boundeddev.recamped.common.block.ReCampedBlocks;
 import net.boundeddev.recamped.common.block.ReCampedNaturalBlocks;
-import net.boundeddev.recamped.common.block.util.RCPTags;
+import net.boundeddev.recamped.common.utility.RCPTags;
 import net.boundeddev.recamped.common.item.ReCampedBurnableItem;
 import net.boundeddev.recamped.common.item.ReCampedFishingBait;
 import net.boundeddev.recamped.common.item.ReCampedFruits;
@@ -73,6 +73,13 @@ public class RCPItemTagProvider extends ItemTagsProvider {
                 .add(ReCampedNaturalBlocks.STRIPPED_ASPEN_WOOD.get().asItem());
 
         tag(ItemTags.PLANKS)
-                .add(ReCampedBlocks.ASPEN_PLANKS.get().asItem());
+                .add(ReCampedBlocks.ASPEN_PLANKS.get().asItem())
+                .add(ReCampedBlocks.LAVENDER_PINE_PLANKS.get().asItem());
+
+        tag(RCPTags.Items.LAVENDER_PINE_WOOD)
+                .add(ReCampedNaturalBlocks.LAVENDER_PINE_LOG.get().asItem())
+                .add(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_LOG.get().asItem())
+                .add(ReCampedNaturalBlocks.LAVENDER_PINE_WOOD.get().asItem())
+                .add(ReCampedNaturalBlocks.STRIPPED_LAVENDER_PINE_WOOD.get().asItem());
     }
 }

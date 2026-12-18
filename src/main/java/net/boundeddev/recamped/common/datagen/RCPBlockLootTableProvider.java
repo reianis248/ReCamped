@@ -4,7 +4,7 @@ import net.boundeddev.recamped.common.block.ReCampedBlocks;
 import net.boundeddev.recamped.common.block.ReCampedNaturalBlocks;
 import net.boundeddev.recamped.common.block.ReCampedBaitCrate;
 import net.boundeddev.recamped.common.block.plant.ReCampedSaplingBlocks;
-import net.boundeddev.recamped.common.block.util.RCPTags;
+import net.boundeddev.recamped.common.utility.RCPTags;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.loot.BlockLootSubProvider;
@@ -85,7 +85,8 @@ public class RCPBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf((ReCampedBlocks.ASPEN_PLANKS.get()));
         dropSelf((ReCampedBlocks.ASPEN_STAIRS.get()));
-        dropSelf((ReCampedBlocks.ASPEN_SLAB.get()));
+        add(ReCampedBlocks.ASPEN_SLAB.get(),
+                block -> createSlabItemTable(ReCampedBlocks.ASPEN_SLAB.get()));
         dropSelf((ReCampedBlocks.ASPEN_FENCE.get()));
         dropSelf((ReCampedBlocks.ASPEN_FENCE_GATE.get()));
         dropSelf((ReCampedBlocks.ASPEN_PRESSURE_PLATE.get()));
@@ -95,7 +96,8 @@ public class RCPBlockLootTableProvider extends BlockLootSubProvider {
 
         dropSelf((ReCampedBlocks.LAVENDER_PINE_PLANKS.get()));
         dropSelf((ReCampedBlocks.LAVENDER_PINE_STAIRS.get()));
-        dropSelf((ReCampedBlocks.LAVENDER_PINE_SLAB.get()));
+        add(ReCampedBlocks.LAVENDER_PINE_SLAB.get(),
+                block -> createSlabItemTable(ReCampedBlocks.LAVENDER_PINE_SLAB.get()));
         dropSelf((ReCampedBlocks.LAVENDER_PINE_FENCE.get()));
         dropSelf((ReCampedBlocks.LAVENDER_PINE_FENCE_GATE.get()));
         dropSelf((ReCampedBlocks.LAVENDER_PINE_PRESSURE_PLATE.get()));

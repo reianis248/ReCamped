@@ -28,13 +28,15 @@ public class DataGenerators {
 
         generator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(RCPBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
-        BlockTagsProvider blockTagsProvider = new RCPBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
-        generator.addProvider(event.includeServer(), blockTagsProvider);
-        generator.addProvider(event.includeServer(), new RCPItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
+        generator.addProvider(event.includeServer(), new RCPRecipeProvider(packOutput, lookupProvider));
 
         generator.addProvider(event.includeServer(), new RCPLanguageProviderEnglish(packOutput, "en_us"));
 
         generator.addProvider(event.includeServer(), new RCPDataMapProvider(packOutput, lookupProvider));
+        BlockTagsProvider blockTagsProvider = new RCPBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
+
+        generator.addProvider(event.includeServer(), blockTagsProvider);
+        generator.addProvider(event.includeServer(), new RCPItemTagProvider(packOutput, lookupProvider, blockTagsProvider.contentsGetter(), existingFileHelper));
 
         generator.addProvider(event.includeClient(), new RCPItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new RCPBlockStateProvider(packOutput, existingFileHelper));
