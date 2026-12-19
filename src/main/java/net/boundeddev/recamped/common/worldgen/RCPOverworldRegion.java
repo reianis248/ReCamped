@@ -56,14 +56,18 @@ public class RCPOverworldRegion extends Region {
                 .build().forEach(point -> builder.add(point, RED_OAK_FOREST));
 
         new ParameterPointListBuilder()
-                .temperature(Temperature.span(Temperature.WARM, Temperature.WARM))
-                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.NEUTRAL))
-                .continentalness(Continentalness.MID_INLAND)
-                .erosion(Erosion.EROSION_4, Erosion.EROSION_4)
+                .temperature(Temperature.span(Temperature.COOL, Temperature.NEUTRAL))
+                .humidity(Humidity.span(Humidity.NEUTRAL, Humidity.WET))
+                .continentalness(Continentalness.span(Continentalness.NEAR_INLAND, Continentalness.FAR_INLAND))
+                .erosion(Erosion.span(Erosion.EROSION_2, Erosion.EROSION_4))
                 .depth(Depth.SURFACE)
                 .weirdness(
                         Weirdness.MID_SLICE_NORMAL_DESCENDING,
-                        Weirdness.MID_SLICE_NORMAL_DESCENDING
+                        Weirdness.MID_SLICE_VARIANT_DESCENDING,
+                        Weirdness.MID_SLICE_NORMAL_ASCENDING,
+                        Weirdness.LOW_SLICE_NORMAL_DESCENDING,
+                        Weirdness.HIGH_SLICE_NORMAL_ASCENDING,
+                        Weirdness.MID_SLICE_VARIANT_ASCENDING
                 )
                 .build().forEach(point -> builder.add(point, AUTUMN_OAK_FOREST));
 

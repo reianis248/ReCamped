@@ -22,14 +22,15 @@ public class RCPBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-        tag(RCPTags.Blocks.AUTUMN_LEAVES)
+        tag(RCPTags.Blocks.AUTUMN_OAK_LEAVES)
                 .add(ReCampedNaturalBlocks.ORANGE_OAK_LEAVES.get())
                 .add(ReCampedNaturalBlocks.YELLOW_OAK_LEAVES.get());
 
         tag(BlockTags.LEAVES)
                 .add(ReCampedNaturalBlocks.ASPEN_LEAVES.get())
                 .add(ReCampedNaturalBlocks.RED_OAK_LEAVES.get())
-                .addTag(RCPTags.Blocks.AUTUMN_LEAVES)
+                .add(ReCampedNaturalBlocks.ORANGE_OAK_LEAVES.get())
+                .add(ReCampedNaturalBlocks.YELLOW_OAK_LEAVES.get())
                 .add(ReCampedNaturalBlocks.YELLOW_OAK_LEAVES.get())
                 .add(ReCampedNaturalBlocks.GOLDEN_BIRCH_LEAVES.get())
                 .add(ReCampedNaturalBlocks.DARK_GOLDEN_BIRCH_LEAVES.get())

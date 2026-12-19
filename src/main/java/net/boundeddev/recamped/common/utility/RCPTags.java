@@ -13,7 +13,7 @@ public class RCPTags {
         public static final TagKey<Block> FLOAT_MISC = createTag("float_misc");
         public static final TagKey<Block> BAIT_CRATE = createTag("bait_crate");
 
-        public static final TagKey<Block> AUTUMN_LEAVES = createTag("autumn_leaves");
+        public static final TagKey<Block> AUTUMN_OAK_LEAVES = createTag("autumn_oak_leaves");
 
         public static final TagKey<Block> LAVENDER_PINE_WOOD = createTag("lavender_pine_wood");
 
