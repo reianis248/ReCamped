@@ -19,9 +19,9 @@ public class ReCampedCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ReCamped.MOD_ID);
 
-    public static final Supplier<CreativeModeTab> RECAMPED = CREATIVE_MODE_TABS.register("recamped",
+    public static final Supplier<CreativeModeTab> RECAMPED = CREATIVE_MODE_TABS.register(ReCamped.MOD_ID,
             () -> CreativeModeTab.builder()
-                    .title(Component.translatable("creative.camped.camped"))
+                    .title(Component.translatable("creative.recamped.recamped"))
                     .icon(() -> new ItemStack(ReCampedNaturalBlocks.RED_OAK_LEAVES.get()))
                     .displayItems(((parameters, output) -> {
                         /* Blocks */

@@ -84,6 +84,7 @@ public class RCPBlockStateProvider extends BlockStateProvider {
         saplingBlock(ReCampedSaplingBlocks.RED_OAK_SAPLING);
         saplingBlock(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING);
         saplingBlock(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING);
+        saplingBlock(ReCampedSaplingBlocks.HUGE_OAK_SAPLING);
         saplingBlock(ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING);
 
 

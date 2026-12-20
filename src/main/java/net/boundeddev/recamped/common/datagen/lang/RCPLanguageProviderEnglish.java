@@ -15,7 +15,7 @@ public class RCPLanguageProviderEnglish extends LanguageProvider {
     }
 
     @Override protected void addTranslations() {
-        add("creative.reamped.camped", "ReCamped");
+        add("creative.recamped.recamped", "ReCamped");
 
         add("biome.recamped.aspen_forest", "Aspen Forest");
         add("biome.recamped.red_oak_forest", "Red Oak Forest");

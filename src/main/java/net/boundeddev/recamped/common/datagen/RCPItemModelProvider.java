@@ -30,6 +30,7 @@ public class RCPItemModelProvider extends ItemModelProvider {
         saplingItem(ReCampedSaplingBlocks.RED_OAK_SAPLING);
         saplingItem(ReCampedSaplingBlocks.AUTUMN_OAK_SAPLING);
         saplingItem(ReCampedSaplingBlocks.GOLDEN_BIRCH_SAPLING);
+        saplingItem(ReCampedSaplingBlocks.HUGE_OAK_SAPLING);
         saplingItem(ReCampedSaplingBlocks.LAVENDER_PINE_SAPLING);
 
 
