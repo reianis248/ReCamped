@@ -60,7 +60,7 @@ public class RCPLanguageProviderEnglish extends LanguageProvider {
 
         add(ReCampedFood.BEAR.get(), "Raw Bear");
         add(ReCampedFood.COOKED_BEAR.get(), "Cooked Bear");
-        add(ReCampedFood.FOX.get(), "Raw Bear");
+        add(ReCampedFood.FOX.get(), "Raw Fox");
         add(ReCampedFood.COOKED_FOX.get(), "Cooked Fox");
         add(ReCampedFruits.ORANGE.get(), "Orange");
         add(ReCampedFruits.TOMATO.get(), "Tomato");

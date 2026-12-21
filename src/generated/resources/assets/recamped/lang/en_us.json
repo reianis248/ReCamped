@@ -32,13 +32,13 @@
   "block.recamped.stripped_lavender_pine_log": "Stripped Lavender Pine Log",
   "block.recamped.stripped_lavender_pine_wood": "Stripped Lavender Pine Wood",
   "block.recamped.yellow_oak_leaves": "Yellow Oak Leaves",
-  "creative.reamped.recamped": "ReCamped",
+  "creative.recamped.recamped": "ReCamped",
+  "item.recamped.bear": "Raw Bear",
   "item.recamped.cooked_bear": "Cooked Bear",
   "item.recamped.cooked_fox": "Cooked Fox",
   "item.recamped.cucumber": "Cucumber",
+  "item.recamped.fox": "Raw Fox",
   "item.recamped.orange": "Orange",
   "item.recamped.plum": "Plum",
-  "item.recamped.raw_bear": "Raw Bear",
-  "item.recamped.raw_fox": "Raw Bear",
   "item.recamped.tomato": "Tomato"
 }

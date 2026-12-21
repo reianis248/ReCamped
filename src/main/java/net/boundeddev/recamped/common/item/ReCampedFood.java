@@ -12,11 +12,11 @@ public class ReCampedFood {
 
     /* RAW MEAT */
     public static final DeferredItem<Item> BEAR = EDIBLE.register(
-            "raw_bear",
+            "bear",
             () -> new Item(new Item.Properties()
                     .food(ReCampedFoodProperties.RAW_COMMON_MEAT)));
     public static final DeferredItem<Item> FOX = EDIBLE.register(
-            "raw_fox",
+            "fox",
             () -> new Item(new Item.Properties()
                     .food(ReCampedFoodProperties.RAW_COMMON_MEAT)));
 

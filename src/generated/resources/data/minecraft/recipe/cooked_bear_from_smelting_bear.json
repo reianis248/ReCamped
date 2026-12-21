@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 150,
+  "experience": 0.25,
+  "group": "meat",
+  "ingredient": {
+    "item": "recamped:bear"
+  },
+  "result": {
+    "count": 1,
+    "id": "recamped:cooked_bear"
+  }
+}
