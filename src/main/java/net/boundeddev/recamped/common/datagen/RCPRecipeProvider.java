@@ -32,9 +32,9 @@ public class RCPRecipeProvider extends RecipeProvider implements IConditionBuild
                 ReCampedFood.FOX);
 
         simpleCooking(recipeOutput, BEAR_COOKABLES, RecipeCategory.FOOD, ReCampedFood.COOKED_BEAR.get(),
-                0.25f, 150, "meat");
+                0.25f, 150, "cooked_bear");
         simpleCooking(recipeOutput, FOX_COOKABLES, RecipeCategory.FOOD, ReCampedFood.COOKED_FOX.get(),
-                0.25f, 150, "meat");
+                0.25f, 150, "cooked_fox");
 
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, ReCampedBlocks.LAVENDER_PINE_PLANKS, 4)
